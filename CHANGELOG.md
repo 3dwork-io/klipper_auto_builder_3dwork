@@ -1,5 +1,8 @@
 # Klipper Firmware Binaries Changelog
 
+## 23/11/2026 05:18
+- Generated firmware binaries with Klipper version: [c9559fa](https://github.com/Klipper3d/klipper/commit/c9559fa) (v.c9559fa)
+
 ## 22/11/2026 04:44
 - Generated firmware binaries with Klipper version: [c9559fa](https://github.com/Klipper3d/klipper/commit/c9559fa) (v.c9559fa)
 
