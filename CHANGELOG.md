@@ -1,5 +1,8 @@
 # Klipper Firmware Binaries Changelog
 
+## 30/11/2026 05:44
+- Generated firmware binaries with Klipper version: [e6c3e65](https://github.com/Klipper3d/klipper/commit/e6c3e65) (v.e6c3e65)
+
 ## 29/11/2026 05:11
 - Generated firmware binaries with Klipper version: [e6c3e65](https://github.com/Klipper3d/klipper/commit/e6c3e65) (v.e6c3e65)
 
