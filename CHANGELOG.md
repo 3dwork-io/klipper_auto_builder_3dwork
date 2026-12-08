@@ -1,5 +1,8 @@
 # Klipper Firmware Binaries Changelog
 
+## 08/12/2026 09:51
+- Generated firmware binaries with Klipper version: [f7e0207](https://github.com/Klipper3d/klipper/commit/f7e0207) (v.f7e0207)
+
 ## 07/12/2026 05:52
 - Generated firmware binaries with Klipper version: [f7e0207](https://github.com/Klipper3d/klipper/commit/f7e0207) (v.f7e0207)
 
