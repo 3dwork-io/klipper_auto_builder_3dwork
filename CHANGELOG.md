@@ -1,5 +1,8 @@
 # Klipper Firmware Binaries Changelog
 
+## 17/12/2026 04:42
+- Generated firmware binaries with Klipper version: [9ef7a5b](https://github.com/Klipper3d/klipper/commit/9ef7a5b) (v.9ef7a5b)
+
 ## 16/12/2026 11:28
 - Generated firmware binaries with Klipper version: [9ef7a5b](https://github.com/Klipper3d/klipper/commit/9ef7a5b) (v.9ef7a5b)
 
