@@ -1,5 +1,8 @@
 # Klipper Firmware Binaries Changelog
 
+## 26/12/2026 04:36
+- Generated firmware binaries with Klipper version: [f80637c](https://github.com/Klipper3d/klipper/commit/f80637c) (v.f80637c)
+
 ## 25/12/2026 04:38
 - Generated firmware binaries with Klipper version: [f80637c](https://github.com/Klipper3d/klipper/commit/f80637c) (v.f80637c)
 
