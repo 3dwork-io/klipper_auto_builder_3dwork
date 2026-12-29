@@ -1,5 +1,8 @@
 # Klipper Firmware Binaries Changelog
 
+## 29/12/2026 06:08
+- Generated firmware binaries with Klipper version: [57330fa](https://github.com/Klipper3d/klipper/commit/57330fa) (v.57330fa)
+
 ## 28/12/2026 04:38
 - Generated firmware binaries with Klipper version: [57330fa](https://github.com/Klipper3d/klipper/commit/57330fa) (v.57330fa)
 
